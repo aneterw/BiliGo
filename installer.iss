@@ -20,6 +20,8 @@ DisableProgramGroupPage=yes
 ; 設定 LicenseFile 後，安裝精靈會顯示授權頁；使用者必須勾選
 ; 「我接受授權合約」才能按下一步繼續安裝。
 LicenseFile=LICENSE.md
+; 安裝位置頁會顯示，使用者可自行更改資料夾（預設為 {autopf}\BiliGo）
+DisableDirPage=no
 OutputDir=dist
 OutputBaseFilename=BiliGo_Setup_{#MyAppVersion}
 SetupIconFile=assets\icon.ico
@@ -45,7 +47,7 @@ Source: "assets\*"; DestDir: "{app}\assets"; Flags: ignoreversion recursesubdirs
 
 [Icons]
 Name: "{group}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"
-Name: "{commondesktop}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"; Tasks: desktopicon
+Name: "{userdesktop}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"; Tasks: desktopicon
 Name: "{userappdata}\Microsoft\Internet Explorer\Quick Launch\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"; Tasks: quicklaunchicon
 
 [Run]
