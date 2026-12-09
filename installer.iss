@@ -25,6 +25,7 @@ DisableDirPage=no
 OutputDir=dist
 OutputBaseFilename=BiliGo_Setup_{#MyAppVersion}
 SetupIconFile=assets\icon.ico
+UninstallDisplayIcon={app}\{#MyAppExeName}
 Compression=lzma
 SolidCompression=yes
 WizardStyle=modern
